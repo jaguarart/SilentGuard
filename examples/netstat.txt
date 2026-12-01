@@ -1,0 +1,6 @@
+Synthetic example — not actual user data
+  TCP    127.0.0.1:8080         0.0.0.0:0              LISTENING       1200
+  TCP    192.168.1.12:50123     1.1.1.1:443            ESTABLISHED     2400
+  TCP    [::1]:50124            [::1]:8080             ESTABLISHED     1200
+  TCP    [fe80::1%5]:50125      [fe80::2%5]:443        ESTABLISHED     2400
+  UDP    0.0.0.0:5353           *:*                                    3600
